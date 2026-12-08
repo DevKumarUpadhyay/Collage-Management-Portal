@@ -1,0 +1,20 @@
+{
+    "students": [
+        {
+            "name": "dev",
+            "age": 3,
+            "email": "devkumarupadhyay07@gmail.com",
+            "roll_no": "3453",
+            "grades": {}
+        }
+    ],
+    "teachers": [
+        {
+            "name": "manish",
+            "age": 45,
+            "email": "manish@gmail.com",
+            "subject": "python",
+            "emp_id": "E23112035500012"
+        }
+    ]
+}

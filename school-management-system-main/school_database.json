@@ -1,0 +1,50 @@
+{
+    "students": [
+        {
+            "name": "nisha",
+            "age": "12",
+            "email": "dev@gmail.com",
+            "roll_no": "13",
+            "grade": {}
+        },
+        {
+            "name": "nna",
+            "age": "88",
+            "email": "defv@gmauil.com",
+            "roll_no": "19",
+            "grade": {}
+        },
+        {
+            "name": "pradeep",
+            "age": "090",
+            "email": "prdp@gmail.com",
+            "roll_no": "2351109",
+            "grade": {}
+        },
+        {
+            "name": "seema",
+            "age": "12",
+            "email": "seema@gmail.com",
+            "roll_no": "0964876",
+            "grade": {}
+        },
+        {
+            "name": "dev",
+            "age": "12",
+            "email": "dev@gmail.com",
+            "roll_no": "1",
+            "grade": {
+                "math": 30.0
+            }
+        }
+    ],
+    "teachers": [
+        {
+            "name": "dev",
+            "age": "12",
+            "email": "dev@gmail.com",
+            "emp_id": "22321242352346435",
+            "subject": "math"
+        }
+    ]
+}
